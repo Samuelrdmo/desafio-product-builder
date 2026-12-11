@@ -43,3 +43,6 @@ next-env.d.ts
 # local workspace files
 /.claude/
 /teste
+
+.vercel
+.env*
