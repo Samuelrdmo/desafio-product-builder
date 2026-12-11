@@ -19,6 +19,7 @@ import Image from "next/image";
 import { usePathname } from "next/navigation";
 import {
   LogOut,
+  ArrowLeft,
   LayoutGrid,
   PanelLeft,
   Receipt,
@@ -29,6 +30,7 @@ import {
   TooltipTrigger,
 } from "@/components/ui/tooltip";
 import { cn } from "@/lib/utils";
+import { estiloBotao } from "@/components/ds/primitivos";
 
 import { useMenu } from "@/lib/use-menu";
 import { sairDaDemonstracao } from "@/app/acoes-acesso";
@@ -69,7 +71,7 @@ export function Casca({
     {
       titulo: "Clínica",
       itens: [
-        { href: "/", rotulo: "Visão geral", icone: LayoutGrid },
+        { href: "/painel", rotulo: "Visão geral", icone: LayoutGrid },
         {
           href: "/cobrancas",
           rotulo: "Cobranças",
@@ -102,7 +104,7 @@ export function Casca({
           )}
         >
           <Link
-            href="/"
+            href="/painel"
             aria-label="Aurora — Visão geral"
             className="focus-visible:ring-sidebar-ring inline-flex items-center justify-center outline-none focus-visible:ring-2 focus-visible:ring-offset-4 focus-visible:ring-offset-sidebar"
           >
@@ -130,10 +132,7 @@ export function Casca({
 
               <ul className="flex flex-col gap-2">
                 {secao.itens.map((item) => {
-                  const ativo =
-                    item.href === "/"
-                      ? caminho === "/"
-                      : caminho.startsWith(item.href);
+                  const ativo = caminho === item.href || caminho.startsWith(`${item.href}/`);
                   const Icone = item.icone;
 
                   const classes = cn(
@@ -243,10 +242,18 @@ export function Casca({
           <p className="text-body-sm font-semibold">{titulo}</p>
         </header>
 
-        <main className="min-h-0 min-w-0 flex-1 overflow-y-auto">
+        <main className="min-h-0 min-w-0 flex-1 overflow-y-auto pb-20">
           <TransicaoTela key={caminho} caminho={caminho}>{children}</TransicaoTela>
         </main>
       </section>
+      <Link
+        href="/"
+        aria-label="Voltar à apresentação do desafio"
+        className={cn(estiloBotao("contorno"), "bg-card fixed right-6 bottom-16 z-40 gap-2 shadow-md")}
+      >
+        <ArrowLeft className="size-4" aria-hidden />
+        Voltar à apresentação
+      </Link>
     </div>
   );
 }

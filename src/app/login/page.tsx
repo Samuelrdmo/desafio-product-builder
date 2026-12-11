@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
+import Link from "next/link";
+import { ArrowLeft } from "lucide-react";
 import { FormularioLogin } from "@/components/app/formulario-login";
 
 export const metadata: Metadata = { title: "Entrar · Clínica Aurora" };
@@ -19,6 +21,7 @@ export default function Login() {
       <section className="bg-card flex min-w-0 flex-col justify-center rounded-painel border px-6 py-12 sm:px-12 lg:px-20">
         <div className="mx-auto w-full max-w-[400px]">
           <div className="bg-indigo mb-10 inline-flex rounded-bloco p-3 md:hidden"><Image src="/brand/simbolo-aurora-branco.png" alt="Clínica Aurora" width={40} height={40} className="size-10 object-contain" /></div>
+          <Link href="/" className="text-body-sm text-muted-foreground hover:text-foreground foco-anel mb-8 inline-flex items-center gap-2 rounded-controle"><ArrowLeft className="size-4" aria-hidden />Voltar à apresentação</Link>
           <p className="text-label text-indigo mb-3 font-semibold tracking-[0.1em] uppercase">Clínica Aurora</p>
           <h1 className="text-heading-1">Bem-vinda, Dra. Helena</h1>
           <p className="text-muted-foreground mt-3 text-body leading-relaxed">Entre para acompanhar o dia a dia da sua clínica.</p>

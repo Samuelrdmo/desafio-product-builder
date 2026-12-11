@@ -10,7 +10,7 @@ export async function entrarNaDemonstracao(_anterior: { erro: string | null }, d
   }
   const armazenamento = await cookies();
   armazenamento.set(COOKIE_SESSAO_DEMO, "helena", { httpOnly: true, sameSite: "lax", secure: process.env.NODE_ENV === "production", path: "/" });
-  redirect("/");
+  redirect("/painel");
 }
 
 export async function sairDaDemonstracao() {

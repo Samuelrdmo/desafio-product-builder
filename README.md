@@ -5,8 +5,9 @@ resolve o maior problema que os dados mostram.
 
 **Hoje, para todos os efeitos, é sexta, 11/12/2026.**
 
+- **Apresentação do desafio** (`/`) — Samuel Ramos, com acessos ao painel, GitHub e Figma
 - **Login fictício** (`/login`) — entrada com o perfil da Dra. Helena
-- **Tela 1 — Visão geral** (`/`)
+- **Tela 1 — Visão geral** (`/painel`)
 - **Tela 2 — Cobranças** (`/cobrancas`)
 - **Design system** (`/design-system`) — tokens, regras e componentes
 
@@ -258,3 +259,14 @@ A foto usada para representar Helena é de **Beatriz Cattel**, gratuita sob a
 [foto original](https://unsplash.com/photos/a-smiling-woman-with-long-brown-hair--UQ85UBIfwo).
 O arquivo local é `public/brand/helena.jpg`; a pessoa retratada não é a personagem
 fictícia do desafio.
+
+
+### Apresentação do desafio
+
+A página inicial é pública e reúne uma breve apresentação de Samuel Ramos e
+três acessos: painel (via login), repositório no GitHub e arquivo no Figma.
+Os links externos abrem em uma nova aba. O texto, os links e a foto do autor
+são configurados em `src/lib/apresentacao.ts`. A foto fornecida pelo autor fica em `public/perfil/samuel-ramos.jpg`. Caso não haja foto configurada,
+o avatar usa as iniciais SR. Após entrar, o destino é `/painel`; a logo e o
+menu do sistema também apontam para essa rota. O login inclui um link de volta
+à apresentação.
