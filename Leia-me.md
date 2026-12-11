@@ -10,6 +10,8 @@ A leitura do JSON apontou dois problemas distintos. Novembro teve 15% menos cons
 
 Separadamente, havia R$ 64.107 em procedimentos realizados e não pagos no trimestre, envolvendo 42 atendimentos de 34 pacientes. Esse valor representava uma oportunidade concreta de recuperação e motivou a escolha da tela de cobranças.
 
+As faltas somam R$ 64.178 no trimestre, praticamente o mesmo valor. Escolhi o não pago por três motivos: é dinheiro já trabalhado, com a cadeira ocupada e o custo já gasto; é recuperável agora, com uma mensagem, enquanto reduzir faltas exige mudar confirmação, cobrar sinal e criar política; e representa 18% de tudo que a clínica faturou no trimestre. A Tela 1 mostra os dois lado a lado, sem esconder a falta.
+
 ## 2. Escolha da solução
 
 Decidi trabalhar em duas frentes: um dashboard para entender o desempenho e a queda no volume de consultas, e uma tela de cobranças para atuar na recuperação dos pagamentos em aberto.
